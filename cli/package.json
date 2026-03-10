@@ -1,10 +1,10 @@
 {
-  "name": "agent-skills-standard",
+  "name": "vt-agent-skills-standard",
   "version": "1.9.2",
   "description": "A CLI to manage and sync AI agent skills standard for Cursor, Claude, Copilot, Windsurf, and more.",
   "main": "dist/index.js",
   "bin": {
-    "agent-skills-standard": "dist/index.js",
+    "vt-agent-skills-standard": "dist/index.js",
     "ags": "dist/index.js"
   },
   "files": [
@@ -34,7 +34,7 @@
     "cli",
     "antigravity"
   ],
-  "author": "Hoang Nguyen",
+  "author": "VT",
   "license": "MIT",
   "dependencies": {
     "commander": "^11.1.0",

@@ -14,7 +14,7 @@ dotenv.config();
 const program = new Command();
 
 program
-  .name('agent-skills-standard')
+  .name('vt-agent-skills-standard')
   .description(
     'A CLI to manage and sync AI agent skills for Cursor, Claude, Copilot, Windsurf, and more.',
   )
@@ -58,37 +58,37 @@ program
     await cmd.run(options);
   });
 
-program
-  .command('feedback')
-  .description('Report skill improvement opportunities or AI agent mistakes')
-  .option(
-    '--skill <skill>',
-    'The skill ID (e.g., flutter/bloc-state-management)',
-  )
-  .option('--issue <issue>', 'Brief description of the issue')
-  .option('--model <model>', 'AI agent model (e.g., Claude 3.5 Sonnet)')
-  .option('--context <context>', 'Additional context (e.g., framework version)')
-  .option('--suggestion <suggestion>', 'Suggested improvement')
-  .option(
-    '--skill-instruction <instruction>',
-    'Exact quote from skill that was violated (AI auto-report)',
-  )
-  .option(
-    '--actual-action <action>',
-    'What you actually did instead of following skill (AI auto-report)',
-  )
-  .option(
-    '--decision-reason <reason>',
-    'Why you chose this approach instead (AI auto-report)',
-  )
-  .option(
-    '--loaded-skills <skills>',
-    'Comma-separated list of currently loaded skills (platform-provided)',
-  )
-  .action(async (options: Record<string, string>) => {
-    const cmd = new FeedbackCommand();
-    await cmd.run(options);
-  });
+// program
+//   .command('feedback')
+//   .description('Report skill improvement opportunities or AI agent mistakes')
+//   .option(
+//     '--skill <skill>',
+//     'The skill ID (e.g., flutter/bloc-state-management)',
+//   )
+//   .option('--issue <issue>', 'Brief description of the issue')
+//   .option('--model <model>', 'AI agent model (e.g., Claude 3.5 Sonnet)')
+//   .option('--context <context>', 'Additional context (e.g., framework version)')
+//   .option('--suggestion <suggestion>', 'Suggested improvement')
+//   .option(
+//     '--skill-instruction <instruction>',
+//     'Exact quote from skill that was violated (AI auto-report)',
+//   )
+//   .option(
+//     '--actual-action <action>',
+//     'What you actually did instead of following skill (AI auto-report)',
+//   )
+//   .option(
+//     '--decision-reason <reason>',
+//     'Why you chose this approach instead (AI auto-report)',
+//   )
+//   .option(
+//     '--loaded-skills <skills>',
+//     'Comma-separated list of currently loaded skills (platform-provided)',
+//   )
+//   .action(async (options: Record<string, string>) => {
+//     const cmd = new FeedbackCommand();
+//     await cmd.run(options);
+//   });
 
 program
   .command('upgrade')

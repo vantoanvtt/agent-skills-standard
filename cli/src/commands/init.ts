@@ -81,7 +81,7 @@ export class InitCommand {
     console.log(pc.gray(`   Selected framework: ${answers.framework}`));
     console.log(
       pc.cyan(
-        '\nNext step: Run `agent-skills-standard sync` to generate rule files.',
+        '\nNext step: Run `vt-agent-skills-standard sync` to generate rule files.',
       ),
     );
   }
